@@ -1,5 +1,9 @@
 # G-CPE · 5G CPE 手机管家
 
+## ??
+
+- [G-CPE v2.6 APK](https://github.com/rothdren-lion/G-CPE/releases/download/v2.6/netmaster.apk)
+
 把一台 Android 手机变成 **5G CPE** 的 App：CPE 蜂窝信息、精确流量统计、短信收发与 Webhook、Wi-Fi 热点频段切换、Magisk 插件（AdGuard Home / Xray / EasyTier）、远程 WebUI，中英双语。
 
 - **G-CPE** 统一安装包 `netmaster.apk` 使用包名 `com.godsun.netmaster`。首次运行在后台检测 Root，未授权时只显示基础功能。授权后开放控制、插件、WebUI 等功能，具体能力取决于设备。Magisk 模块可选。
