@@ -1,6 +1,6 @@
 # G-CPE · 5G CPE 手机管家
 
-## ??
+## 下载
 
 - [G-CPE v2.6 APK](https://github.com/rothdren-lion/G-CPE/releases/download/v2.6/netmaster.apk)
 
