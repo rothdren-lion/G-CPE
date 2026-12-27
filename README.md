@@ -2,7 +2,7 @@
 
 ## 下载
 
-- [G-CPE v2.6 APK](https://github.com/rothdren-lion/G-CPE/releases/download/v2.6/netmaster.apk)
+- [G-CPE v2.6 APK](https://github.com/rothdren-lion/G-CPE/releases/latest/download/g-cpe.apk)
 
 把一台 Android 手机变成 **5G CPE** 的 App：CPE 蜂窝信息、精确流量统计、短信收发与 Webhook、Wi-Fi 热点频段切换、Magisk 插件（AdGuard Home / Xray / EasyTier）、远程 WebUI，中英双语。
 
